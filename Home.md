@@ -16,3 +16,4 @@ A continuación se presentan los enlaces a las evidencias de las pruebas funcion
 * [Eliminación de vehículos](https://github.com/dasetova/LiftitTest/wiki/Eliminaci%C3%B3n-de-veh%C3%ADculos)
 
 ## List to map
+* [Solución segundo punto](https://github.com/dasetova/LiftitTest/wiki/List-to-map)
