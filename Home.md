@@ -5,10 +5,12 @@ A continuación se presentan los enlaces a las evidencias de las pruebas funcion
 * Listar propietarios
 * Creación de propietarios
 * Edición de propietarios
+* Detalles de propiertario
 * Eliminación de propietarios
 
 ## Módulos de vehículos (vehicles)
 * Listar y filtrar vehículos
 * Creación de vehículos
 * Edición de vehículos
+* Detalles de vehículo
 * Eliminación de vehículos
