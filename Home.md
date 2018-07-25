@@ -2,7 +2,7 @@
 A continuación se presentan los enlaces a las evidencias de las pruebas funcionales realizadas al desarrollo de la prueba práctica de desarrollador backend senior Liftit.
 
 ## Módulo de propietarios (owners)
-* Listar propietarios
+* [Listar propietarios](https://github.com/dasetova/LiftitTest/wiki/Listar-propietarios)
 * Creación de propietarios
 * Edición de propietarios
 * Detalles de propiertario
