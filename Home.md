@@ -9,8 +9,10 @@ A continuación se presentan los enlaces a las evidencias de las pruebas funcion
 * [Eliminación de propietarios](https://github.com/dasetova/LiftitTest/wiki/Eliminaci%C3%B3n-de-propietarios)
 
 ## Módulos de vehículos (vehicles)
-* Listar y filtrar vehículos
-* Creación de vehículos
-* Edición de vehículos
-* Detalles de vehículo
-* Eliminación de vehículos
+* [Listar y filtrar vehículos](https://github.com/dasetova/LiftitTest/wiki/Listar-y-filtrar-veh%C3%ADculos)
+* [Creación de vehículos](https://github.com/dasetova/LiftitTest/wiki/Creaci%C3%B3n-de-veh%C3%ADculos)
+* [Edición de vehículos](https://github.com/dasetova/LiftitTest/wiki/Edici%C3%B3n-de-veh%C3%ADculos)
+* [Detalles de vehículo](https://github.com/dasetova/LiftitTest/wiki/Detalles-de-veh%C3%ADculo)
+* [Eliminación de vehículos](https://github.com/dasetova/LiftitTest/wiki/Eliminaci%C3%B3n-de-veh%C3%ADculos)
+
+## List to map
